@@ -1,4 +1,8 @@
-`{
+
+      // NOTE: "fables" have been fetched for the user below, indicating
+      // that his profile page has been visited.  Note also that his email address
+      // has been fetched, indicating that he is the currentUser.`
+{
   entities: {
     authors: {
       24: {
@@ -9,9 +13,6 @@
         creation_date: "2018-05-27 10:2:54"
         },
 
-      // NOTE: "fables" have been fetched for the user below, indicating
-      // that his profile page has been visited.  Note also that his email address
-      // has been fetched, indicating that he is the currentUser.
 
       37: {
         id: 379,
