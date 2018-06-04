@@ -60,14 +60,14 @@
       41: {
         id: 41,
         text: "Text",
-        bitable_id: 31949,
+        bitable_id: 31,
         content_type: "paragraph"
         ord: 1
         },
         
       32: {
         id: 32,
-        url: "http://www.unsplash.com/fakeimage.png",
+        url: "http://www.yello.com/howdy.png",
         chunkable_id: 23,
         content_type: "image"
         ord: 2
@@ -88,7 +88,6 @@
         article_id: 19,
         publish_date: "2018-02-27 10:23:54",
         bits: [ 41, 21 ]
-        current_user_likes: false
         },
         
       423: {
@@ -98,7 +97,6 @@
         article_id: 19,
         publish_date: "2018-02-27 10:23:54",
         bits: [ 61, 21 ]
-        current_user_likes: false
         },
 
       64: {
@@ -107,7 +105,6 @@
         article_id: 19,
         publish_date: "2018-02-27 10:23:54",
         bits: [ 72 ]
-        current_user_likes: false
         }
       }
     },
