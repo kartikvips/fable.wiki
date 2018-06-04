@@ -1,13 +1,6 @@
 # MVP List
 Fable, a Medium clone, is a blog site that allows authors to share unique perspectives for the public. 
 
-* Stories
-* Commenting on stories
-* Follows and feed
-* Likes
-* Bonus: Topics/categories
-* Bonus: Bookmarks
-
 ## 1. Hosting on Heroku (06/05/2018)
 ## 2. New account creation, login, and guest/demo login (06/06/2018, 1 day)
 Authors can sign up, sign in, log out
