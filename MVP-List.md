@@ -16,9 +16,9 @@ Comments use same editor as fables
 ## 5. Feed, Main Page (06/13/2018, 2 day)
 There is a public main feed for all users
 Logged in users have feed based on follows
-## 6. Search Fables/Authors (04/12/2018, 2 day)
+## 6. Search Fables/Authors (06/15/2018, 2 day)
 Authors can search for Fables/Authors
-## 7. Production README (06/13/2018, 0.5 days)
+## 7. Production README (06/15/2018, 0.5 days)
 
 
 ## Bonus
