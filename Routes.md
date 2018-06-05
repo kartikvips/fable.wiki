@@ -28,7 +28,7 @@
 * `/login`
 * `/signup`
 * `/feed` - fable feed, homepage
-* `/authors/:userId` - user profile
+* `/users/:userId` - user profile
 * `/fables/new` - create a fable
 * `/fables/:fableID` - fable show
 * `/fables/:fableID/edit` - update a fable
