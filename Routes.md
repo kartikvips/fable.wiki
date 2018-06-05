@@ -2,9 +2,14 @@
 ## HTML
 `GET / StaticPagesController#root`
 ## API Endpoints
-### `authors`
-* `GET /api/authors` - returns the user information of displayed chirps and for the User Search feature
-* `POST /api/authors` - sign up
+### `users`
+* `GET /api/users` - returns the user information 
+* `POST /api/users` - sign up
+* `PATCH /api/users` - returns the user information 
+* `POST /api/users/:user_id/follow` - follow user
+* `DELETE /api/users/:user_id/follow` - unfollow user
+* `POST /api/users/:fable_id/bookmarks` - bookmark a fable
+* `DELETE /api/users/:fable_id/bookmarks` - delete bookmark
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
