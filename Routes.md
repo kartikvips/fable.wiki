@@ -15,11 +15,11 @@
 * `DELETE /api/session` - log out
 ### `fables`
 * `GET /api/fables` - returns relevant fables (filtered by data/params)
-* `GET /api/fables/:id` - returns fable
+* `GET /api/fables/:fable_id` - returns fable
 * `POST /api/fables` - creates a fable
-* `PATCH /api/fables/:id` - edit a fable
-* `DELETE /api/fables/:id` - remove a fable
-* `UPDATE /api/fables/:id/edit` - update a fable
+* `PATCH /api/fables/:fable_id` - edit a fable
+* `DELETE /api/fables/:fable_id` - remove a fable
+* `UPDATE /api/fables/:fable_id/edit` - update a fable
 ### `likes`
 * `POST /api/fables/:fable_id/likes` - like a fable
 * `DELETE /api/fables/:fable_id/likes` - unlike a fable
