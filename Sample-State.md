@@ -3,7 +3,7 @@
   entities: {
     authors: {
       24: {
-        id: 244,
+        id: 24,
         full_name: "Andres Alfaro",
         bio: "TA Life.",
         avatar_url: "http://www.dododo.com/aa.png",
@@ -12,7 +12,7 @@
 
 
       37: {
-        id: 379,
+        id: 37,
         full_name: "Jackie Chan",
         bio: "An empty delight.",
         e-mail: "jackiedaman@boomboompow.com",
