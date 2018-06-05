@@ -68,14 +68,14 @@
       32: {
         id: 32,
         url: "http://www.yello.com/howdy.png",
-        chunkable_id: 23,
+        bitable_id: 23,
         content_type: "image"
         ord: 2
         },
 
       45: {
         id: 45,
-        chunkable_id: 23,
+        bitable_id: 23,
         content_type: "divider"
         ord: 5
         }
