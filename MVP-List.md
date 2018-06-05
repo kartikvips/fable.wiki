@@ -39,8 +39,9 @@ https://secure-refuge-84438.herokuapp.com/
 
 ## Bonus
 
-## Likes and Bookmarks (06/--/2018, 2 day)
-Logged in users can 'like' fables
-The like count is displayed for each fable
-Logged in users can 'like' fables
-Bookmarked fables show up in profile
+## Likes, Bookmarks, Follows (06/--/2018, 2 day)
+* Logged in users can 'like' fables
+* The like count is displayed for each fable
+* Logged in users can 'like' fables
+* Bookmarked fables show up in profile
+* Logged in users can 'follow' other users
