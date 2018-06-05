@@ -2,6 +2,7 @@
 Fable, a Medium clone, is a blog site that allows authors to share unique perspectives for the public. 
 
 ## 1. Hosting on Heroku (06/05/2018)
+https://secure-refuge-84438.herokuapp.com/
 ## 2. New account creation, login, and guest/demo login (06/06/2018, 1 day)
 * Authors can sign up, sign in, log out
 * Authors can use a demo login to try the site
