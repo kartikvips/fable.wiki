@@ -1,11 +1,12 @@
 # Database Schema
 
-## `authors`
+## `users`
 
 |column name|data type|details| 
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`full_name`|string|not null, indexed|
+|`firstname`|string|not null, indexed|
+|`lastname`|string|not null, indexed|
 |`email`|string|not null, indexed, unique|
 |`img_url`|string|not null|
 |`password_digest`|string|not null|
@@ -13,7 +14,8 @@
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* index on `full_name, unique: true`
+* index on `full_name`
+* index on `email, unique: true`
 * index on `session_token, unique: true`
 
 ## `fables`
@@ -22,14 +24,14 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`body`|string|not null|
-|`author_id`|integer|not null, indexed, foreign_key|
+|`user_id`|integer|not null, indexed, foreign_key|
 |`category_id`|integer|not null, indexed, foreign_key|
 |`published_date`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* `author_id` references `users`
-* index on `author_id`
+* `user_id` references `users`
+* index on `user_id`
 
 ## `comments`
 
@@ -37,8 +39,8 @@
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
 |`body`|string|not null|
-|`author_id`|integer|not null, indexed, foreign_key|
-|`category_id`|integer|not null, indexed, foreign_key|
+|`user_id`|integer|not null, indexed, foreign_key|
+|`fable_id`|integer|not null, indexed, foreign_key|
 |`published_date`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
@@ -48,7 +50,7 @@
 |column name|data type|details| 
 |-----------|---------|-------|
 |`id`|integer|not null, primary key|
-|`author_id`|integer|not null, indexed, foreign_key|
+|`user_id`|integer|not null, indexed, foreign_key|
 |`fable_id`|integer|not null, indexed, foreign_key|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
