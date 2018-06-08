@@ -13,7 +13,7 @@ https://fable-one.herokuapp.com/
 * Seeded with info to demonstrate this feature
 ## 3. Fables (06/08/2018, 2 days)
 * Logged in users can write fables
-* Logged in users can edit existing chirps
+* Logged in users can edit existing fables
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
