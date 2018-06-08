@@ -7,7 +7,6 @@ https://fable-one.herokuapp.com/
 * users can sign up, sign in, log out
 * users can use a demo login to try the site
 * users can't use certain features without logging in (creating a fable, bookmarking, liking, and commenting)
-* users can follow other users
 * Adequate styling
 * Smooth, bug-free navigation
 * Seeded with info to demonstrate this feature
